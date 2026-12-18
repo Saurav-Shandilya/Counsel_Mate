@@ -20,6 +20,8 @@ run-name: DevSecOps ${{ inputs.request_id || github.sha }}
   push:
     branches:
     - main
+    paths-ignore:
+    - .github/workflows/devsecops.yml
   pull_request:
     branches:
     - main
